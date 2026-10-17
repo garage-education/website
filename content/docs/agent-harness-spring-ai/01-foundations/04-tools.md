@@ -499,7 +499,7 @@ LangChain ships each common job as one middleware. Table 4.1 lists the closest m
 | `ToolCallingAdvisor` | Built into `create_agent`: a model node and a tools node | Chapter 4. Chapter 5 uses `bind_tools` without an agent. |
 | `MessageChatMemoryAdvisor` | A `checkpointer` on `create_agent`; `SummarizationMiddleware` to shorten it | Memory, Chapter 10 |
 | `QuestionAnswerAdvisor`, `RetrievalAugmentationAdvisor` | No built-in middleware. A retrieval tool or a `before_model` middleware | Retrieval, Chapter 12 |
-| `SafeGuardAdvisor` | `PIIMiddleware` blocks or masks personal data | Guardrails, Chapter 7 |
+| `SafeGuardAdvisor` | No built-in word list. `PIIMiddleware` blocks or masks personal data. Chapter 7 writes a `SafeGuardMiddleware`. | Guardrails, Chapter 7 |
 | `StructuredOutputValidationAdvisor` | `response_format` on `create_agent` | |
 | `SimpleLoggerAdvisor` | No built-in middleware. A callback handler, like `observation_logging.py` | Observability, Part 5 |
 

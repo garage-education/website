@@ -129,7 +129,7 @@ Table 6.1 lists each reason and the limit behind it.
 | `TIMEOUT` | `TIMEOUT = 60 s` | Time per run |
 | `LOOP_DETECTED` | `MAX_REPEATS = 3` | Repeated identical tool calls |
 
-<p class="caption">Table 6.1. The stop reasons and their limits. Chapter 9 adds <code>APPROVAL_TIMEOUT</code> and <code>REJECTED</code>.</p>
+<p class="caption">Table 6.1. The stop reasons and their limits. Chapter 7 adds <code>BLOCKED</code>. Chapter 9 adds <code>APPROVAL_TIMEOUT</code> and <code>REJECTED</code>.</p>
 
 ### What the framework stops on its own
 
@@ -209,7 +209,7 @@ The loop checks the rules after each model reply. Figure 6.1 shows the order.
 <div class="lang-tabs__bar" role="tablist" aria-label="Code language"><button type="button" role="tab" class="lang-tab" id="t3-java-tab" data-lang="java" aria-controls="t3-java" aria-selected="true">Java</button><button type="button" role="tab" class="lang-tab" id="t3-python-tab" data-lang="python" aria-controls="t3-python" aria-selected="false">Python</button></div>
 <div class="lang-panel" role="tabpanel" id="t3-java" data-lang="java" data-label="Java" aria-labelledby="t3-java-tab">
 
-This is the full `AgentLoop.java` in the repository. The new lines are the three constants, the three tracking variables, and the stop-rule block.
+This is the full `AgentLoop.java` at the end of this chapter. The new lines are the three constants, the three tracking variables, and the stop-rule block.
 
 ```java
 package com.garageeducation.harness;
@@ -369,7 +369,7 @@ Each rule needs one variable:
 </div>
 <div class="lang-panel" role="tabpanel" id="t3-python" data-lang="python" data-label="Python" aria-labelledby="t3-python-tab">
 
-This is the full `agent_loop.py` in the repository. The new lines are the three constants, the three tracking variables, and the stop-rule block.
+This is the full `agent_loop.py` at the end of this chapter. The new lines are the three constants, the three tracking variables, and the stop-rule block.
 
 ```python
 """The agent loop, written by hand."""

@@ -259,7 +259,7 @@
         shape = svg('line', { x1: x1, y1: y, x2: x2, y2: y, class: 'seq-msg ' + kind, 'marker-end': mNormal }, g);
         labelX = (x1 + x2) / 2;
       }
-      var text = svg('text', { x: labelX, y: m.from === m.to ? y - 14 : y - 4, 'text-anchor': 'middle', class: 'seq-label' }, g);
+      var text = svg('text', { x: labelX, y: kind === 'note' ? y + 1 : m.from === m.to ? y - 14 : y - 4, 'text-anchor': 'middle', class: 'seq-label' }, g);
       text.textContent = (i + 1) + '. ' + m.label;
       return { g: g, shape: shape, text: text, kind: kind };
     });

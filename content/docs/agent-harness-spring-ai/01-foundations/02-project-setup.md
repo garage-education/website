@@ -321,6 +321,7 @@ logging:
 | `[halt]` | `Assistant.askHaltToolCall` | The Chapter 5 path: no tool runs |
 | `[loop]` | `AgentLoop.run` | One step or one stop decision of your loop |
 | `[tool]` | `LogTools.countErrors` | The tool ran, with its arguments and result |
+| `[guard]` | `AgentLoop.run` | A guardrail blocked the question or rejected a tool call, from Chapter 7 |
 
 
 </div>
@@ -510,6 +511,7 @@ Table 2.1 lists what each log line means.
 | `[halt]` | `Assistant.ask_halt_tool_call` | The Chapter 5 path: no tool runs |
 | `[loop]` | `AgentLoop.run` | One step or one stop decision of your loop |
 | `[tool]` | `LogTools.count_errors` | The tool ran, with its arguments and result |
+| `[guard]` | `AgentLoop.run` | A guardrail blocked the question or rejected a tool call, from Chapter 7 |
 | `"GET /… HTTP/1.1" 200` | `uvicorn.access` | One HTTP request ends, with its status code |
 
 </div>
