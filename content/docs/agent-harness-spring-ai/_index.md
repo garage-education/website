@@ -1,6 +1,6 @@
 ---
-title: Building an Agent Harness with Spring AI
-linktitle: Agent Harness with Spring AI
+title: Building an Agent Harness
+linktitle: Agent Harness
 summary: Build the code around a large language model in Java. Tools, the agent loop, memory, hybrid retrieval, skills, sub-agents, evals, and durable execution with Temporal, one chapter at a time.
 weight: 1
 
@@ -10,7 +10,7 @@ draft: false
 toc: true
 ---
 
-## About "Building an Agent Harness with Spring AI"
+## About "Building an Agent Harness"
 
 This book teaches engineers to build an agent harness with Spring AI in Java. Chapters 2 to 8 also show every step in Python with LangChain. The running example is the Log Incident Watcher. Read the chapters in order. Each chapter adds one idea. Run the code in each chapter before you read the next one. All examples use fake data and run offline.
 
